@@ -1,5 +1,7 @@
 # Ayo Ola — AI Product & Design Engineer Portfolio
 
+**Live Site:** [https://ayo-ola-portfolio.vercel.app](https://ayo-ola-portfolio.vercel.app)
+
 A high-craft, interactive Swiss Editorial (`Paper` ↔ `Obsidian`) portfolio built with **Next.js 15**, **TypeScript**, **Tailwind CSS v4**, and **Framer Motion**.
 
 Built to behave like a real software product rather than a static image gallery—featuring live clickable builds of commercial work, responsive Desktop/Tablet/Mobile previews, a mathematical spring physics workbench, a device-aware `⌘K` / `Ctrl+K` command palette, and a grounded Role Fit assistant.
