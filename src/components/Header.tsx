@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Command, Moon, Search, Sun } from "lucide-react";
 import { SITE_CONFIG } from "@/data/portfolio";
+import { BrandMark } from "./BrandMark";
 import { useTheme } from "./ThemeProvider";
 import { useDeviceShortcut } from "@/hooks/useDeviceShortcut";
 
@@ -30,12 +31,9 @@ export function Header({ onOpenCommand }: HeaderProps) {
         {/* Brand Monogram */}
         <Link
           href="/"
-          className="font-semibold tracking-[-0.03em] text-sm sm:text-[15px] uppercase flex items-center gap-2 group"
+          className="font-semibold tracking-[-0.03em] text-sm sm:text-[15px] uppercase flex items-center gap-2.5 group"
         >
-          <span
-            className="inline-block w-2 h-2 rounded-full transition-transform duration-300 group-hover:scale-125"
-            style={{ backgroundColor: "var(--accent)" }}
-          />
+          <BrandMark className="h-[18px] sm:h-[20px] w-auto shrink-0 transition-transform duration-300 group-hover:scale-105" />
           <span>{SITE_CONFIG.monogram}</span>
         </Link>
 

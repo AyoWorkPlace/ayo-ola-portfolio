@@ -3,6 +3,7 @@
 import React from "react";
 import { ArrowUpRight, Check, Copy, Mail } from "lucide-react";
 import { SITE_CONFIG } from "@/data/portfolio";
+import { BrandMark } from "./BrandMark";
 import { Magnetic } from "./Magnetic";
 import { useDeviceShortcut } from "@/hooks/useDeviceShortcut";
 
@@ -134,7 +135,10 @@ export function Footer({
           className="mx-auto max-w-[1380px] px-4 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-3 font-mono-tech text-[10.5px] uppercase tracking-[0.1em]"
           style={{ color: "var(--muted)" }}
         >
-          <span>© 2026 {SITE_CONFIG.monogram} · AI PRODUCT &amp; DESIGN ENGINEER</span>
+          <span className="inline-flex items-center gap-2">
+            <BrandMark className="h-[13px] w-auto shrink-0" />
+            <span>© 2026 {SITE_CONFIG.monogram} · AI PRODUCT &amp; DESIGN ENGINEER</span>
+          </span>
           <button
             type="button"
             onClick={onOpenCommand}
